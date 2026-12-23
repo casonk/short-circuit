@@ -62,6 +62,7 @@ Mark items `[x]` when complete and move them to Done.
 
 ## Done
 
+- [x] [manual:2026-12-23] **Run CI jobs only when relevant files change.** Jobs are skipped when a change cannot affect them (rules in `ci.yml`).
 - [x] [manual:2026-08-09] Publish the roaming plan's JSON/Markdown pair with an atomic generation-directory commit and safe orphan-staging recovery (2026-10-31): both files are staged privately and the directory is renamed into place; stale staging directories are removed conservatively on the next render.
 
 - [x] [manual:2026-10-23] **Edge check compares the endpoint against the NordVPN exit** —
