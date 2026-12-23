@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Unreleased
 
 ### Changed
+- Re-render three architecture PNGs that PlantUML had clipped at 4096 px.
 - CI: jobs are skipped when a change cannot affect them (rules in `ci.yml`).
 - Publish the roaming plan as one atomic generation directory. `render_roaming_policy.py render` now writes
   `roaming-plan.json` and `roaming-plan.md` into a private staging directory beside the output and renames it
